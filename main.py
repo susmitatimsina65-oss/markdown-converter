@@ -13,3 +13,6 @@ if __name__ == "__main__":
     src = sys.argv[1]
     with open(src) as f:
         print(md_to_html(f.read()))
+
+def wrap_html(body, title="Document"):
+    return f"<!DOCTYPE html>\n<html>\n<head><title>{title}</title></head>\n<body>\n{body}\n</body>\n</html>"
